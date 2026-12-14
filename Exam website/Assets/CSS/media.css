@@ -1,0 +1,12 @@
+/* Additional custom responsive adjustments */
+@media (max-width: 576px) {
+    .custom-navbar .navbar-brand img {
+        height: 45px;
+    }
+    .menu-card {
+        padding: 25px 15px;
+    }
+    .feature-box i {
+        font-size: 2.2rem;
+    }
+}
